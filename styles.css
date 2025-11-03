@@ -1,0 +1,192 @@
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #eeeeee;
+}
+
+header {
+  background-color: #0e0031;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+header h1 {
+  color: white;
+}
+
+h1, h2 {
+  text-align: center;
+  color: #0e0031;
+}
+
+#nombre{
+  font-size: 40px;
+  color: black;
+  margin: 20px;
+  height: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 50px;
+}
+
+.card {
+  box-shadow: 5px 5px 0px rgb(207, 207, 207);
+  position: relative;
+  color: white;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 250px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  text-align: center;
+  background-size: cover;
+  background-position: center;
+  transition: all 0.4s ease;
+}
+
+/* Fondo oscuro semitransparente */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  transition: background-color 0.3s ease;
+  z-index: 0;
+}
+
+.card:hover::before {
+  background-color: rgba(0, 0, 0, 0.7);
+}
+
+/* Texto */
+.titulo, .descripcion {
+  position: relative;
+  z-index: 1;
+  padding: 50px 15px;
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.titulo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.descripcion {
+  font-size: 0.9rem;
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* Hover: cambia de título a descripción */
+.card:hover .titulo {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+.card:hover .descripcion {
+  opacity: 0.9;
+  transform: translateY(0);
+  font-size: 1.2rem;
+}
+
+/* ======== ASIGNAR IMÁGENES ======== */
+.consultoria {
+  background-image: url("img/Consultoría en transformación digital e ia.jpg");
+}
+
+.ciberseguridad {
+  background-image: url("img/Ciberseguridad Avanzada.jpg");
+}
+
+.nube {
+  background-image: url("img/Infraestructura en la Nube y DevOps.jpg");
+}
+
+.plataforma {
+  background-image: url("img/Plataforma de Gestión Inteligente.jpeg");
+}
+
+.solucion {
+  background-image: url("img/Solución de Ciberseguridad Basada en IA.jpg");
+}
+
+.iot {
+  background-image: url("img/Dispositivo IoT para Monitoreo Empresarial.jpg");
+}
+
+/* ======== BOTÓN DE COTIZAR ======== */
+.boton-container {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.btn-cotizar {
+  background-color: #0e0031;
+  color: white;
+  text-decoration: none;
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.btn-cotizar:hover {
+  background-color: #2a0d7a;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+}
+
+/* ======== PÁGINA DE COTIZACIÓN ======== */
+.formulario-section {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.formulario-cotizacion {
+  display: flex;
+  flex-direction: column;
+}
+
+.formulario-cotizacion label {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #0e0031;
+}
+
+.formulario-cotizacion input,
+.formulario-cotizacion select,
+.formulario-cotizacion textarea {
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.btn-enviar {
+  margin-top: 20px;
+  background-color: #0e0031;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-enviar:hover {
+  background-color: #2a0d7a;
+}
